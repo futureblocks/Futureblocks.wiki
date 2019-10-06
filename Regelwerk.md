@@ -15,6 +15,7 @@ d) eine der in a) bis c) gelisteten Strafen auf Bewährung.
 4. Nach Rollen betteln bringt nichts!
 5. Das Verbreiten von Kettenbriefen, Falschmeldungen etc (FakeNews) ist untersagt. Auch wenn es sich um eine Warnung vor einen bestimmten Nutzer handelt.
 6. Sollten sich in einem Kanal weitere **mit gültiger ID versehene** Regeln befinden, überschreiben diese diese.
+7. Der Name, Status und das Profilbild müssen ebenfalls den Regeln entsprechen. Du musst der alleinige Urheber deines Namen und Profilbildes sein. 
 
 ### §2 Verhalten im Textchat
 Die in §1 genannten Regeln werden in Textchat um folgende erweitert:
