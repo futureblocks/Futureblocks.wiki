@@ -27,7 +27,7 @@ Die in §1 genannten Regeln werden in Textchat um folgende erweitert:
 7. keine Bot-Befehle spammen
 8. keine Bewerbungen in unpassenden Kanälen
 9. in die Lobby gehören nur den Server betreffende Nachrichten
-10. Das Versenden von Verlinkungen auf Inhalt im Internet ist grundsätzlich untersagt. Eine Liste an Ausnahmen existiert bereits befindet sich **hier**. Die Rolle link-power ist davon ausgenommen.
+10. Das Versenden von Verlinkungen auf Inhalt im Internet ist grundsätzlich untersagt. Eine Liste an Ausnahmen existiert bereits befindet sich [**HIER**](https://github.com/futureblocks/general/wiki/Freigegebene-Links). Die Rolle link-power ist davon ausgenommen.
 
 
 _Zu beachten: Ironie und/oder Sarkasmus ist nicht immer eindeutig. Deswegen die Bitte: Erst denken, dann abschicken._
