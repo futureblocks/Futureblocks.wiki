@@ -36,7 +36,43 @@ _Zu beachten: Ironie und/oder Sarkasmus ist nicht immer eindeutig. Deswegen die 
 ### §3 Werbung
 Um Werbung zu verbreiten ist eine Genehmigung eines Teammitgliedes erforderlich. Sonderregeln gelten in gekennzeichneten Kanälen. Diese finden sich in den angehefteten Nachrichten
 
-### §4 Support
+### §5 Verhalten in Sprachkanälen
+
+Die in §1 genannten Regeln werden in Sprachkanälen um folgende erweitert:
+
+1. Gegen Verwirrung: Sofern man nicht in naher Zukunft vor hat, zu reden, am Besten das Mikro in Discord muten
+2. Bei längerer Abwesenheit, bitte in AFK-Channel wechseln.
+3. Stellt eure Lautstärke angemessen ein.
+4. Vermeidet Hintergrundgeräusche.
+5. Eigenmächtiges Abspielen von Musik ist untersagt. Dasselbe gilt für Soundboards, Stimmverzerrer etc.
+6. kein “Channel-Hopping” - also das springen zwischen zwei oder mehreren Sprachkanälen sowie das mehrmalige absichtliche Verbinden mit anschließender Trennung der Verbindung - ist untersagt.
+7. Das Aufnehmen von anderen ist - auch mit Einwilligung - **STRENGSTENS** untersagt.
+
+### §5 Rollen
+Auf dem Server gibt es in hierarischer Anordnung folgende Rollen:
+
+1. Owner - Serverbesitzer
+2. Leitung - Serverleitung
+3. Admin - Administratoren
+4. Organisation - Für Events & Marketing
+5. Developer - Für Technik zuständig
+6. Team+ - Sammelrolle für alle Ränge ab Developer aufwärts
+7. Moderator - Für Minecraft- und Discordmoderation zuständig
+8. Supporter - Für euch im Support!
+9. Builder - Für Design und Bau auf dem Server zuständig
+10. Team - Das gesamte Team
+11. Bewerber - Spieler, deren Bewerbung aufgenommen wurde
+12. VIP - Besondere Personen auf dem Server
+13. YouTuber
+14. Premium - Spieler mit Premium-Rang
+15. Freund - Bekannter / Freund der Leitung / Owner
+16. Bot - Jegliche Bots, die einem den Discord-Alltag erleichtern
+17. Spieler - Normaler Spieler
+
+### §5a Details zu den Rollen
+Weitere Details folgen noch.
+
+### §6 Support
 Als Spieler habt Ihr Anspruch auf Text- und Sprach-Support.
 1. Text-Support erhaltet ihr, in dem ihr im Support-Channel auf die dort angezeigte Nachricht reagiert und dann in den für euch erstellten Channel schreibt. Ein Supporter wird sich demnächst um euch kümmern. Das Ticket könnt Ihr mit t!close wieder schließen.
 2. Sprach-Support erhaltet ihr indem ihr in das Support-Wartezimmer geht. Demnächst werdet ihr von einem Supporter in den Supportraum verschoben - sofern ein Supporter im Support ist.
