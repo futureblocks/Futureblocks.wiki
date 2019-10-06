@@ -36,7 +36,7 @@ _Zu beachten: Ironie und/oder Sarkasmus ist nicht immer eindeutig. Deswegen die 
 ### §3 Werbung
 Um Werbung zu verbreiten ist eine Genehmigung eines Teammitgliedes erforderlich. Sonderregeln gelten in gekennzeichneten Kanälen. Diese finden sich in den angehefteten Nachrichten
 
-### §5 Verhalten in Sprachkanälen
+### §4 Verhalten in Sprachkanälen
 
 Die in §1 genannten Regeln werden in Sprachkanälen um folgende erweitert:
 
@@ -83,3 +83,6 @@ Als Spieler habt Ihr Anspruch auf Text- und Sprach-Support.
 2. Das Team besitzt gegenüber allen Mitgliedern des Servers ein Weisungsrecht, welches sich auf das Unterlassen bzw. Beseitigen von Regelwerksverstößen beschränkt.
 3. Bewerbungsphasen für das Team werden im Voraus angekündigt. Ohne Bewerbungsphase werden im Regelfall keine Teammitglieder aufgenommen. Eine Ankündigung wird im #news Channel gepostet.
 4. Missstände müssen **sofort** an einen Owner gemeldet werden.
+
+## Teil 3: Minecraft-Server
+Auf dem Minecraft-Server gelten grundsätzlich die gleichen Verhaltensregeln, wie auf dem Discord Server. Der Vollständigkeit halber werden diese im Folgenden aufgelistet.
