@@ -77,3 +77,9 @@ Als Spieler habt Ihr Anspruch auf Text- und Sprach-Support.
 1. Text-Support erhaltet ihr, in dem ihr im Support-Channel auf die dort angezeigte Nachricht reagiert und dann in den für euch erstellten Channel schreibt. Ein Supporter wird sich demnächst um euch kümmern. Das Ticket könnt Ihr mit t!close wieder schließen.
 2. Sprach-Support erhaltet ihr indem ihr in das Support-Wartezimmer geht. Demnächst werdet ihr von einem Supporter in den Supportraum verschoben - sofern ein Supporter im Support ist.
 3. Solltet Ihr ernsthaft eine direkte Frage an einen Admin, Leiter Owner haben, könnt ihr diese über den Support kontaktieren. Die Supporter geben die Info dann weiter.
+
+### §7 Team
+1. Das Team verfügt über ein Selbstverwaltungsrecht. Das Team hat das Recht in allen eigenen Angelegenheiten selbst zu entscheiden.
+2. Das Team besitzt gegenüber allen Mitgliedern des Servers ein Weisungsrecht, welches sich auf das Unterlassen bzw. Beseitigen von Regelwerksverstößen beschränkt.
+3. Bewerbungsphasen für das Team werden im Voraus angekündigt. Ohne Bewerbungsphase werden im Regelfall keine Teammitglieder aufgenommen. Eine Ankündigung wird im #news Channel gepostet.
+4. Missstände müssen **sofort** an einen Owner gemeldet werden.
