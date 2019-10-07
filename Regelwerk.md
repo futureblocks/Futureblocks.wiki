@@ -86,3 +86,26 @@ Als Spieler habt Ihr Anspruch auf Text- und Sprach-Support.
 
 ## Teil 3: Minecraft-Server
 Auf dem Minecraft-Server gelten grundsätzlich die gleichen Verhaltensregeln, wie auf dem Discord Server. Der Vollständigkeit halber werden diese im Folgenden aufgelistet.
+
+### §1 Akzeptanz
+Mit dem Spielen auf dem Server erklärst du dich automatisch mit den Regeln einverstanden.
+
+### §2 Allgemeines Verhalten
+1. Kein Rechtsmissbrauch
+2. Keine Beleidigenden Bauwerke
+3. Keine rechtsextremistischen Bauwerke
+4. Keine andere Spieler provozierenden Bauwerke
+5. Keine pornographischen Bauwerke
+
+### §3 Verhalten im Chat
+Für den Chat gelten folgende Regeln, die zu §2 ergänzt werden:
+1. Kein Spam, auch nicht per PN
+2. Bei Supportfragen, bitte nicht Owner zuspammen, sondern Support fragen
+3. __§2 Absatz 2 ergänzend gilt:__ Keine Beleidigungen im Chat
+4. __§2 Absatz 3 ergänzend gilt:__ Keine rechtsextremistischen Ausdrücke im Chat
+5. __§2 Absatz 4 ergänzend gilt:__ Keine andere Spieler provozierenden Nachrichten
+6. Keine pornographischen Nachrichten
+7. Farben nicht im Übermaß verwenden
+8. Betteln um Ränge bringt **nichts**.
+9. Mehrfaches versuchen von nicht freigegebenen Befehlen mit folgender Abfassung des Ärgers darüber im Support ist verboten
+10. Kein CapsLock (Bitte nicht mehr als 50% der Nachricht in GROßBUCHSTABEN, vor Allem nicht ohne Grund)
