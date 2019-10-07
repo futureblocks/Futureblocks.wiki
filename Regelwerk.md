@@ -109,3 +109,26 @@ Für den Chat gelten folgende Regeln, die zu §2 ergänzt werden:
 8. Betteln um Ränge bringt **nichts**.
 9. Mehrfaches versuchen von nicht freigegebenen Befehlen mit folgender Abfassung des Ärgers darüber im Support ist verboten
 10. Kein CapsLock (Bitte nicht mehr als 50% der Nachricht in GROßBUCHSTABEN, vor Allem nicht ohne Grund)
+
+### §4 Verfügbare Team-Ränge
+Solltet ihr euch bewerben wollen, dann achtet auf den News-Chat im Discord-Server (dc.futureblocks.de). Dort werden Bewerbungsphasen bekannt gegeben.
+Folgende Team-Ränge gibt es:
+1. Owner
+2. Leitung
+3. Admin
+4. Developer
+5. Mod
+6. Supporter
+7. Builder
+
+### §5 User-Ränge
+Alle in §5a aufgeführten User-Ränge sind grundsätzlich durch Ingame-Geld erhältlich. Um diese schneller zu erhalten, kannst du diese in unserem Online-Shop gegen Echtgeld kaufen.
+Info an alle Rechts-Nerd: Ja, das ist Mojang-EULA-Konform. Weitere Infos folgen.
+
+### §5a Verfügbare User-Ränge
+1. Zero
+2. Platin
+3. Ultra+ (Nur bei Events erhältlich)
+4. Ultra
+5. Premium
+6. Spieler (Standard-Rang)
