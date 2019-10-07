@@ -1,0 +1,1 @@
+Bitte lies dir die Regeln durch.
